@@ -1,5 +1,5 @@
 // prof code
-let socket = new WebSocket("ws://localhost:8001/");
+let socket = new WebSocket("wss://botthing-u7mj.onrender.com/");
 
 socket.addEventListener('open',()=>{
 document.getElementById("enter").addEventListener("click", ()=>{
