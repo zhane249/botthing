@@ -1,4 +1,5 @@
 import random
+import os
 import asyncio
 from websockets.asyncio.server import serve
 
@@ -74,8 +75,8 @@ def loop (message):
       reply = random.choice(fallbacks)
 
   return(reply)
-
-port = 8001
+# troubleshooting render.com server
+port = int(os.getenv("PORT", "8001"))
 
 
 
@@ -87,7 +88,7 @@ async def echo(websocket):
 
 async def main():
 # Starts the server on localhost at port 
-    async with serve(echo, "localhost", port) as server:
+    async with serve(echo, "0.0.0.0", port) as server:
         print(f"WebSocket server running on ws://localhost:{port}")
         await server.serve_forever()
 
