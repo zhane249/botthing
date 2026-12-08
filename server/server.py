@@ -75,7 +75,7 @@ def loop (message):
 
   return(reply)
 
-port = 3000
+port = 8001
 
 
 
@@ -88,8 +88,8 @@ async def echo(websocket):
 async def main():
 # Starts the server on localhost at port 
     async with serve(echo, "localhost", port) as server:
-        print("WebSocket server running on ws://localhost:"+port)
-    await server.serve_forever()
+        print(f"WebSocket server running on ws://localhost:{port}")
+        await server.serve_forever()
 
 if __name__ == "__main__":
     asyncio.run(main())

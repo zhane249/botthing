@@ -1,0 +1,17 @@
+// prof code
+let socket = new WebSocket("ws://localhost:8001/");
+
+socket.addEventListener('open',()=>{
+document.getElementById("enter").addEventListener("click", ()=>{
+    let prompt = document.getElementById("prompt");
+    let input = prompt.value;
+    socket.send(input);
+prompt.value = "";
+
+
+});
+socket.addEventListener('message',(message)=>{
+console.log(message.data);
+// display data in screen here instead of console.log
+})
+});
