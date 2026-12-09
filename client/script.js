@@ -4,13 +4,6 @@ let prompt = document.getElementById("prompt");
 let enter = document.getElementById("enter");
 let response = document.getElementById("response")
 
-enter.addEventListener("click",()=>{
-    socket.send(prompt.value);
-});
-
-socket.addEventListener("message", (event)=>{
-    response.textContent = event.data;
-})
 
 socket.addEventListener('open',()=>{
 document.getElementById("enter").addEventListener("click", ()=>{
@@ -23,6 +16,7 @@ prompt.value = "";
 });
 socket.addEventListener('message',(message)=>{
 console.log(message.data);
+response.innerText = message.data;
 //next step p tag getelementid of that tag and attach text to .innertext 
 // display data in screen here instead of console.log
 })
