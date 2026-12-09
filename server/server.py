@@ -71,7 +71,8 @@ def loop (message):
     if keyword in text:
       reply = random.choice(rules[keyword])
 
-  if reply == "":
+
+7t5  if reply == "":
       reply = random.choice(fallbacks)
 
   return(reply)

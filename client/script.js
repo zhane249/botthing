@@ -12,6 +12,7 @@ prompt.value = "";
 });
 socket.addEventListener('message',(message)=>{
 console.log(message.data);
+//next step p tag getelementid of that tag and attach text to .innertext 
 // display data in screen here instead of console.log
 })
 });
