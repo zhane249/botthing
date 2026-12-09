@@ -3,95 +3,138 @@ import os
 import asyncio
 from websockets.asyncio.server import serve
 
-rules ={
-    #dresscode
-    "hoodie":[
-        "Are we going to bed or the airport?",
-        "Love that we are valuing comfort!",
-        "Do you have an exam coming up? Or pulling an all-nighter?"
+rules = {
+    #not allowed and alternatives
+    "sweet": [
+        "Request denied. Suggested alternative: steamed carrots.",
+        "Sweet foods are not recommended. Please select organic ingredients with less than 1 percent sugar.",
+        "Your request has been redirected to dry turkey breasts with a side of salad."
     ],
-    "sweatpants":[
-        "No one's going to be sweating looking at your fit for sure.",
-        "Yay! Is it pajama day?",
-        "Now when are you going to wash those?"
+    "candy": [
+        "Candy is not an approved food item. You may not consume",
+        "Request denied. Please consume steamed items only.",
+        "Suggested replacement: tofu."
     ],
-    "tanktop":[
-        "going to the gym? At least pick a cute top...",
-        "are those DIY?",
-        "put on deoderant if you are exposing your pits..."
+    "dessert": [
+        "Dessert is not included in your approved meal plan.",
+        "Request denied. Sugar is not in your life plan.",
+        "Please select an alternative."
     ],
-    "dressshirt":[
-        "Okay employment!",
-        "Tuck it in please! Or are you going for the just woke up look?",
-        "chic! What are you doing for the bottom?"
+    "fried": [
+        "Fried food is DISAPPROVED, any further mention will result in deductions from spending account",
+        "Cooking method rejected.",
+        "Not approved due to dietary restrictions, avoid oil all together."
     ],
-    "dress":[
-        "Not bad, finally you have proper plans?",
-        "the price tag is still on, darling...",
-        "twirl!"
+
+    #meal times
+    "when": [
+        "Your scheduled meal time is 8:00 AM.",
+        "Your scheduled meal time is 12:00 PM.",
+        "Your scheduled meal time is 6:00 PM.",
+        "Please refer to your assigned meal schedule."
     ],
-    "jeans":[
-        "Are you going for the millinial look? Step away from the sneakers!",
-        "Predictable...but I guess its everyday.",
-        "Jeans aren't for you honey."
+
+    #meals 
+    "breakfast": [
+        "Boiled eggs and steamed spinach.",
+        "Steamed chicken and cucumber.",
+        "Boiled sweet potato and eggs."
     ],
-#conv
-    "hello":[
-        "let's start fresh today, outfits determine the mood afterall!",
-        "Come on slow poke! You gotta match the look to the weather and temperture!",
-        "Don't take too long picking the outfit out!"
+    "lunch": [
+        "Boiled chicken breast and broccoli.",
+        "Steamed fish and cabbage.",
+        "Lean beef and boiled carrots."
     ],
-    "boring":[
-        "I agree, where's the pizzaz?",
-        "Time to get some new clothes!",
-        "Where's the color?!"
+    "dinner": [
+        "Steamed chicken and zucchini.",
+        "Boiled fish and spinach.",
+        "Lean pork and steamed cauliflower."
     ],
-    "ugly":[
-        "You just have to find the right shell, hermit crab.",
-        "Just a styling issue, lets see...",
-        "Everyone has a look that works for them! Don't be impatient, we will find it!"
+    "vegetable": [
+        "Steamed broccoli.",
+        "Boiled carrots.",
+        "Steamed cabbage.",
+        "Boiled spinach.",
+        "Steamed cauliflower."
+    ],
+    "meat": [
+        "Boiled chicken breast.",
+        "Steamed white fish.",
+        "Boiled lean beef.",
+        "Steamed lean pork."
+    ],
+    "hungry": [
+        "Cravings are a sign of lack of self control, please practice restraint.",
+        "Please be mindful you may only eat during the scheduled times.",
+        "Please select from the approved meal options."
+    ],
+    "eat": [
+        "You may consume boiled chicken and broccoli.",
+        "You may consume steamed fish and carrots.",
+        "You may consume lean beef and cabbage.",
+        "You may consume steamed pork and zucchini.",
+        "You may consume boiled eggs and spinach."
+    ],
+
+    #basic greetings/ common phrases
+    "hello": [
+        "Welcome to your dietary management system.",
+        "Please state your food-related request.",
+        "Your dietary assistant is ready."
+    ],
+    "boring": [
+        "Flavor is not a priority in the approved meal plan.",
+        "Your feedback has been recorded.",
+        "Meal variety is determined by the system."
+    ],
+    "why": [
+        "Your meal options have been optimized by the system.",
+        "Dietary decisions are automatically generated.",
+        "The system has selected the appropriate options."
     ]
 }
 
-fallbacks =[
-    "You want to walk out the door like that?",
-    "Interesting, I see.",
-    "Hmmm...no, do NOT do that.",
-    "Now that's a choice Miranda would approve!",
-    "Are you sure? Uhhh...look closer in the mirror darling."
+fallbacks = [
+    "Request not recognized. Please specify a food item.",
+    "Please select from the approved food categories.",
+    "Your request could not be processed.",
+    "Suggested meal: boiled chicken and steamed vegetables.",
+    "Please specify what or when you would like to eat."
 ]
 
-print("You're here. Let's hear what we are working with today.")
+print("Dietary management system activated.")
 
-def loop (message):
-  text = message.lower()
-  reply =""
+def loop(message):
+    text = message.lower()
+    reply = ""
 
-  for keyword in rules:
-    if keyword in text:
-      reply = random.choice(rules[keyword])
+    for keyword in rules:
+        if keyword in text:
+            reply = random.choice(rules[keyword])
+            break
+
+    if reply == "":
+        reply = random.choice(fallbacks)
+
+    return reply
 
 
-7t5  if reply == "":
-      reply = random.choice(fallbacks)
-
-  return(reply)
-# troubleshooting render.com server
+#render server
 port = int(os.getenv("PORT", "8001"))
 
 
-
-# prof code 
+#prof code
 async def echo(websocket):
     async for message in websocket:
         print(f"Received: {message}")
         await websocket.send(loop(message))
 
+
 async def main():
-# Starts the server on localhost at port 
     async with serve(echo, "0.0.0.0", port) as server:
         print(f"WebSocket server running on ws://localhost:{port}")
         await server.serve_forever()
+
 
 if __name__ == "__main__":
     asyncio.run(main())
