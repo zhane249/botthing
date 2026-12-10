@@ -14,7 +14,7 @@ h2{
     text-align: center;
 }body{
     margin: 0;
-    background-color:#f7f4ed ;
+    background-color: palegoldenrod ;
     font-family: Arial, Helvetica, sans-serif;
     color: antiquewhite;
 }
@@ -52,7 +52,15 @@ h2{
 }
 
 h1{
-    color:#343d31;
+    color:#30281b;
+
+}
+h2, h3{
+    color: #63392f;
+
+}
+p{
+    color: #686
 }
 .category h2{
     font-size: 22px;
