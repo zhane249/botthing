@@ -120,6 +120,9 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  box-sizing: border-box;
 }
 .dailyGuidance p {
   font-size: 13px;
@@ -134,8 +137,8 @@ p {
     min-width: 0;
 }
 .dailyGuidance model-viewer{
-    width: 140px;
-    height: 160px;
+    width: 40%;
+    height: 180px;
     flex-shrink: 0;
     background-color: transparent;
 }
@@ -252,4 +255,15 @@ p {
   height: 100%;
   object-fit: fill;
   display: block;
+}
+
+@media(max-width: 600px){
+    .dailyGuidance{
+        flex-direction: row;
+        padding: 15px;
+    }
+    .dailyGuidance model-viewer{
+        width: 40%;
+        height: 160px;
+    }
 }
