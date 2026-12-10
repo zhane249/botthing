@@ -6,13 +6,24 @@ let response = document.getElementById("response")
 
 
 socket.addEventListener('open',()=>{
+
+    //suggestions
+let suggestions = document.querySelectorAll(".suggestions button");
+
+for(let button of suggestions){
+    button.addEventListener("click", ()=> {
+        socket.send(button.innerText);
+    });
+}
+
+//ask button
 document.getElementById("enter").addEventListener("click", ()=>{
     let prompt = document.getElementById("prompt");
     let input = prompt.value;
     socket.send(input);
 prompt.value = "";
 
-
+//bot response
 });
 socket.addEventListener('message',(message)=>{
 console.log(message.data);
