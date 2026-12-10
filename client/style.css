@@ -14,7 +14,7 @@ h2{
     text-align: center;
 }body{
     margin: 0;
-    background-color: skyblue;
+    background-color:#f7f4ed ;
     font-family: Arial, Helvetica, sans-serif;
     color: antiquewhite;
 }
@@ -31,7 +31,7 @@ h2{
     font-size: 30px;
 }
 .greeting p{
-    color:black
+    color:#77796e
 };
 .categories{
     display: flex;
@@ -39,14 +39,53 @@ h2{
     gap: 15px;
 }
 .category{
-    background-color: pink;
+    background-color: #30281b;
     padding: 30px;
     border-radius: 15px;
     text-decoration: none;
-    color: orange;
+    color: #343d31;
     font-size: 20px;
     cursor: pointer;
 }
 .category:active{
-    background-color: greenyellow
+    background-color: 63392F
+}
+
+h1{
+    color:#343d31;
+}
+.category h2{
+    font-size: 22px;
+    margin: 0;
+}
+.category p{
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+.food{
+    background-color:#FA9393;
+}
+.rest{
+    background-color: #93FAFA;
+}
+.social{
+    background-color: #C793FA;
+}
+.spending{
+    background-color: #C7FA93;
+}
+.dailyGuidance{
+    background-color: #D1E3AA;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+.dailyGuidance p{
+    font-size: 13px;
+    color:#77796e;
+}
+.dailyGuidance h3{
+    font-size: 18px;
+    color:#30281b;
 }
