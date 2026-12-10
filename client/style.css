@@ -31,8 +31,8 @@ h2{
     font-size: 30px;
 }
 .greeting p{
-    color:#77796e
-};
+    color:#77796e;
+}
 .categories{
     display: flex;
     flex-direction: column;
