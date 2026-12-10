@@ -6,6 +6,9 @@
         <link rel="stylesheet" href="style.css"/>
     </head>
     <body>
+        <div id="loadingScreen">
+            <img src="images/loading.gif">
+        </div>
         <h2>How may I help you make the day regret-less?</h2>
 <div class="dailyGuidance">
     <p>YOUR DAILY REMINDERS</p>
@@ -31,5 +34,10 @@
                 <h2>Spending</h2>
             <p>Make thoughtful purchases, no refunds</p></a>
         </div>
+        <script>
+            setTimeout(()=>{
+                document.getElementById("loadingScreen").style.display="none";
+            },4000);
+            </script>
     </body>
     </html>

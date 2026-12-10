@@ -14,9 +14,10 @@ h2{
     text-align: center;
 }body{
     margin: 0;
-    background-color: palegoldenrod ;
-    font-family: Arial, Helvetica, sans-serif;
-    color: antiquewhite;
+    background-color: #F8F3DF ;
+    font-family: "Nunito", sans-serif;
+    color: #51483C;
+    
 }
 .app{
     max-width: 400px;
@@ -72,16 +73,16 @@ p{
     margin-bottom: 0;
 }
 .food{
-    background-color:#FA9393;
+    background-color:#EFB5A0;
 }
 .rest{
-    background-color: #93FAFA;
+    background-color: #AFD9D5;
 }
 .social{
-    background-color: #C793FA;
+    background-color: #C9DFE5;
 }
 .spending{
-    background-color: #C7FA93;
+    background-color: #D5DDB4;
 }
 .dailyGuidance{
     background-color: #D1E3AA;
@@ -103,12 +104,11 @@ p{
     font-size: 16px;
 }
 .foodHeader{
-    background-color:#FA9393;
+    background-color:#F6C5BC;
     border-radius: 25px;
-    padding: 25px;
+    padding: 30px;
     margin-top: 20px;
     margin-bottom: 25px;
-    text-align: center;
 
 }
 .foodHeader h1{
@@ -128,17 +128,24 @@ p{
 }
 .suggestions button {
     background-color: #ffffff;
-    color: #30281b;
-    border: 1px solid #c7b9a7;
-    border-radius: 12px;
-    padding: 15px;
-    font-size: 15px;
+    color: #63392F;
+    border: none;
+    border-radius: 20px;
+    padding: 18px;
+    font-size: 16px;
     text-align: left;
+    box-shadow: 0 3px 10px #30281b08;
     cursor: pointer;
+    transition: 0.3s;
 
 }
+
 .suggestions button:active{
     background-color: #FA9393;
+}
+.suggestions button:hover{
+    background-color: #F6C5BC;
+    transform: translateY(-2px);
 }
 .question{
     display: flex;
@@ -154,8 +161,8 @@ p{
     background-color: wheat;
 }
 #enter{
-    background-color: #63392F;
-    color: wheat;
+    background-color: #CF4933;
+    color: whitesmoke;
     border: none;
     border-radius: 15px;
     padding: 15px 20px;
@@ -163,14 +170,14 @@ p{
     cursor: pointer;
 }
 #enter:active{
-    background-color: #30281b;
+    background-color: #AFD9D5;
 }
 .answer{
-    background-color: #D1E3AA;
-    padding: 20px;
-    border-radius: 15px;
+    background-color: #CF4933;
+    padding: 25px;
+    border-radius: 25px;
     margin-top: 25px;
-    min-height: 80px;
+    line-height: 1.6;
 }
 .answer h4{
     font-size: 12px;
@@ -181,4 +188,16 @@ p{
     color: #30281b;
     font-size: 16px;
     line-height: 1.5;
+}
+
+#loadingScreen{
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background-color: #f7f4ed;
+}
+#loadingScreen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
