@@ -89,3 +89,71 @@ h1{
     font-size: 18px;
     color:#30281b;
 }
+.backButton{
+    color:#63392F;
+    text-decoration: none;
+    font-size: 16px;
+}
+.foodHeader{
+    background-color:#FA9393;
+    border-radius: 25px;
+    padding: 25px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+
+}
+.foodHeader h1{
+    font-size: 35px;
+    color: #30281b;
+    margin: 10px;
+}
+.foodHeader p{
+    font-size: 14px;
+    color: #63392F;
+}
+.suggestions{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+.suggestions button {
+    background-color: #ffffff;
+    color: #30281b;
+    border: 1px solid #c7b9a7;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+
+}
+.suggestions button:active{
+    background-color: #FA9393;
+}
+.question{
+    display: flex;
+    gap: 10px;
+}
+#prompt{
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    border: 1px solid #c7b9a7;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: wheat;
+}
+#enter{
+    background-color: #63392F;
+    color: wheat;
+    border: none;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#enter:active{
+    background-color: #30281b;
+}
