@@ -116,6 +116,10 @@ p {
   padding: 20px;
   border-radius: 15px;
   margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 .dailyGuidance p {
   font-size: 13px;
@@ -124,6 +128,16 @@ p {
 .dailyGuidance h3 {
   font-size: 18px;
   color: #30281b;
+}
+.guidanceText{
+    flex: 1;
+    min-width: 0;
+}
+.dailyGuidance model-viewer{
+    width: 140px;
+    height: 160px;
+    flex-shrink: 0;
+    background-color: transparent;
 }
 .backButton {
   color: #63392f;
