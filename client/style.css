@@ -135,7 +135,15 @@ p {
   border-radius: 25px;
   padding: 30px;
   margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   margin-bottom: 25px;
+}
+.foodIcon{
+    width: 100%;
+    height: 100px;
+    object-fit: contain;
 }
 .foodHeader h1 {
   font-size: 45px;
