@@ -1,11 +1,11 @@
 .category {
-display: block;
-padding: 30px;
-border-radius:15px;
-text-decoration: none;
-color: #343d31;
-font-size: 20px;
-cursor: pointer;
+  display: block;
+  padding: 30px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #343d31;
+  font-size: 20px;
+  cursor: pointer;
 }
 .category:hover {
   background-color: rgb(173, 161, 161);
@@ -59,7 +59,6 @@ h4 {
   width: 100%;
   box-sizing: border-box;
   display: block;
-  
 }
 .category:active {
   background-color: 63392F;
@@ -100,16 +99,16 @@ p {
   margin-bottom: 0;
 }
 .food {
-  background-color: #EFB0A4;
+  background-color: #efb0a4;
 }
 .rest {
-  background-color: #B8DDEB;
+  background-color: #b8ddeb;
 }
 .social {
-  background-color: #F1DF9B;
+  background-color: #f1df9b;
 }
 .spending {
-  background-color: #D8C6E5;
+  background-color: #d8c6e5;
 }
 .dailyGuidance {
   background-color: #d1e3aa;
@@ -132,15 +131,15 @@ p {
   font-size: 18px;
   color: #30281b;
 }
-.guidanceText{
-    flex: 1;
-    min-width: 0;
+.guidanceText {
+  flex: 1;
+  min-width: 0;
 }
-.dailyGuidance model-viewer{
-    width: 40%;
-    height: 180px;
-    flex-shrink: 0;
-    background-color: transparent;
+.dailyGuidance model-viewer {
+  width: 40%;
+  height: 180px;
+  flex-shrink: 0;
+  background-color: transparent;
 }
 .backButton {
   color: #63392f;
@@ -148,7 +147,7 @@ p {
   font-size: 16px;
 }
 .foodHeader {
-  background-color: #EFB0A4;
+  background-color: #efb0a4;
   border-radius: 25px;
   padding: 20px;
   margin-top: 20px;
@@ -158,11 +157,11 @@ p {
   margin-bottom: 25px;
   gap: 10px;
 }
-.foodIcon{
-    width: 10=40%;
-    height: 140px;
-    object-fit: contain;
-    flex-shrink: 0;
+.foodIcon {
+  width: 10=40%;
+  height: 140px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 .foodHeader h1 {
   font-size: 45px;
@@ -257,13 +256,13 @@ p {
   display: block;
 }
 
-@media(max-width: 600px){
-    .dailyGuidance{
-        flex-direction: row;
-        padding: 15px;
-    }
-    .dailyGuidance model-viewer{
-        width: 40%;
-        height: 160px;
-    }
+@media (max-width: 600px) {
+  .dailyGuidance {
+    flex-direction: row;
+    padding: 15px;
+  }
+  .dailyGuidance model-viewer {
+    width: 40%;
+    height: 160px;
+  }
 }

@@ -3,12 +3,17 @@
   <head>
     <title>Homepage</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Patrick+Hand&family=Unkempt:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Patrick+Hand&family=Unkempt:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
-    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
-
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"
+    ></script>
   </head>
   <body>
     <div id="loadingScreen">
@@ -16,35 +21,42 @@
     </div>
     <h1>How may I help you make the day regret-less?</h1>
     <div class="dailyGuidance">
-        <div class="guidanceText">
-      <p>YOUR DAILY REMINDERS</p>
-      <h3>A better day begins with better decisions.</h3>
-      <p>We're here to help you make the right ones.</p>
-        </div>
-      <model-viewer src="models/chibi.glb" camera-controls touch-action="none" disable-zoom disable-pan interaction-prompt="none">
-    </model-viewer>
+      <div class="guidanceText">
+        <p>YOUR DAILY REMINDERS</p>
+        <h3>A better day begins with better decisions.</h3>
+        <p>We're here to help you make the right ones.</p>
+      </div>
+      <model-viewer
+        src="models/chibi.glb"
+        camera-controls
+        touch-action="none"
+        disable-zoom
+        disable-pan
+        interaction-prompt="none"
+      >
+      </model-viewer>
     </div>
 
-<div class="app">
-    <div class="categories">
-      <a class="category food" href="food.html">
-        <h2>Food</h2>
-        <p>Manage Your Food Consumption</p>
-      </a>
-      <a class="category rest" href="#">
-        <h2>Rest</h2>
-        <p>Find time to reacharge</p></a
-      >
-      <a class="category social" href="#"
-        ><h2>Social</h2>
-        <p>Make lasting connections</p></a
-      >
-      <a class="category spending" href="#">
-        <h2>Spending</h2>
-        <p>Make thoughtful purchases, no refunds</p></a
-      >
+    <div class="app">
+      <div class="categories">
+        <a class="category food" href="food.html">
+          <h2>Food</h2>
+          <p>Manage Your Food Consumption</p>
+        </a>
+        <a class="category rest" href="#">
+          <h2>Rest</h2>
+          <p>Find time to reacharge</p></a
+        >
+        <a class="category social" href="#"
+          ><h2>Social</h2>
+          <p>Make lasting connections</p></a
+        >
+        <a class="category spending" href="#">
+          <h2>Spending</h2>
+          <p>Make thoughtful purchases, no refunds</p></a
+        >
+      </div>
     </div>
-</div>
     <script>
       setTimeout(() => {
         document.getElementById("loadingScreen").style.display = "none";
